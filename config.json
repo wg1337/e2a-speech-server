@@ -1,0 +1,13 @@
+{
+    "url": "http://ray-serve-tts-serve-svc.kuberay-service.svc.cluster.local:8000/v1/audio/speech",
+    "api_key": "",
+    "model": "",
+    "voice": "cori",
+    "instructions": "calm, natural pace",
+    "send_language": false,
+    "extra": {
+        "task_type": "CustomVoice",
+        "temperature": 0.5
+    },
+    "timeout_seconds": 300
+}
