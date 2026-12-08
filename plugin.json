@@ -1,0 +1,19 @@
+{
+    "version": 1,
+    "label": "Speech server (OpenAI-compatible /v1/audio/speech)",
+    "languages": {
+        "eng": "english"
+    },
+    "clone": false,
+    "samplerate": 24000,
+    "devices": "server",
+    "models": {
+        "qwen3-tts-customvoice": "Qwen3-TTS 1.7B CustomVoice"
+    },
+    "voices": {
+        "cori": "Cori (trained)",
+        "ryan": "Ryan",
+        "aiden": "Aiden",
+        "vivian": "Vivian"
+    }
+}
